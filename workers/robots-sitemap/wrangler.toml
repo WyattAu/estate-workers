@@ -1,0 +1,7 @@
+name = "robots-sitemap"
+main = "src/robots-worker.mjs"
+compatibility_date = "2026-12-01"
+
+routes = [
+  { pattern = "qualifications.wyattau.com/robots.txt", zone_name = "wyattau.com" },
+]

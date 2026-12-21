@@ -1,0 +1,6 @@
+name = "security-headers"
+main = "src/security-headers.mjs"
+compatibility_date = "2026-12-01"
+
+# Pass-through header middleware (legacy route set; the qualifications
+# route now belongs to qualifications-redirect).

@@ -1,0 +1,9 @@
+name = "qualifications-redirect"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+
+# 301 hub: qualifications.wyattau.com/{highers,gcse,ilc,cbse}/* to the
+# per-subject sites; everything else to wyattau.com. See README.
+routes = [
+  { pattern = "qualifications.wyattau.com/*", zone_name = "wyattau.com" },
+]
