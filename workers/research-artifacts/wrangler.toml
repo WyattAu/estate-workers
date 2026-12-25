@@ -1,0 +1,9 @@
+name = "research-artifacts"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+
+# Public shareable copies of the outreach lanes' S1/S2 artifacts.
+# Replies ("report" / "audit") are fulfilled with these URLs.
+routes = [
+  { pattern = "wyattau.com/research/*", zone_name = "wyattau.com" },
+]
